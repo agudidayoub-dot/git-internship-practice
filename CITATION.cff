@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software using the metadata in this file."
+type: software
+title: "Ayoub Git Internship Practice"
+authors:
+  - family-names: "AGUDID"
+    given-names: "AYOUB"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/agudidayoub-dot/git-internship-practice"
+url: "https://agudidayoub-dot.github.io/git-internship-practice/"
+abstract: "A small C project documenting practical Git and GitHub exercises, repository collaboration, documentation and website publication."
