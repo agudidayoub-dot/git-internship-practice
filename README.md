@@ -1,0 +1,19 @@
+# Ayoub Git Internship Practice
+
+A small C project used to study Git and GitHub.
+
+## Author
+
+AGUDID AYOUB
+
+## Compile and run
+
+Use GCC to compile hello.c into hello.exe, then run the executable.
+
+## Learning topics
+
+- Staging and commits
+- Comparing changes
+- File management and restoration
+- Cloning and synchronization
+- Branches and pull requests
